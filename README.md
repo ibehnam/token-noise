@@ -76,7 +76,8 @@ for name, phi, se in zip(result.names, result.phi, result.se):
 and **left-out** effect (the score that the complete prompt loses without it), which Section 3.2 reports beside the
 Shapley value, and the scores of the reference and the complete prompt. `game.grouped(...)` merges components into
 larger players, such as spans of words or one player for everything but the attribute values (Section 4.6 and
-Appendix E.2), and `WordGame.build(system=...)` adds a persona's clauses as players.
+Appendix E.2). `WordGame.build(system=...)` adds the words of a persona's system message, and `grouped` makes each
+of its clauses one player, as Section 3.5 does.
 
 ## An edit game
 
