@@ -132,7 +132,7 @@ class EditGame:
 
 
 # --------------------------------------------------------------------------------------------------------------------
-# The word game (Section 3.4; Appendix B.3)
+# The word game (Section 3.4; Appendix E.2)
 
 
 @dataclass(frozen=True)
@@ -276,7 +276,7 @@ class WordGame:
 
     def grouped(self, *, groups: Mapping[str, Sequence[int]]) -> WordGame:
         """The game in which each group of units is one player, present exactly when all its units are; an absent
-        group shows each unit's own reference (Appendix B.3). Players follow the order of `groups`, then every unit in
+        group shows each unit's own reference (Appendix E.2). Players follow the order of `groups`, then every unit in
         no group is a player of its own, in prompt order."""
         grouped = {u for members in groups.values() for u in members}
         rest = [(self.units[u].text, (u,)) for u in range(len(self.units)) if u not in grouped]

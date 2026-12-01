@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "choiceaudit: Shapley-value audits of LLM-simulated choice experiments"
+authors:
+  - family-names: Mohammadi
+    given-names: Behnam
+license: MIT
+preferred-citation:
+  type: article
+  title: "Token Noise and the Illusion of Preference: A Shapley Value Framework for Auditing LLM-Simulated Choice Experiments"
+  authors:
+    - family-names: Mohammadi
+      given-names: Behnam
+  journal: "arXiv preprint arXiv:2404.01332"
+  doi: "10.48550/arXiv.2404.01332"
+  url: "https://arxiv.org/abs/2404.01332"
+  year: 2026
