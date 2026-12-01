@@ -237,7 +237,7 @@ class WordGame:
             if any(left.end > right.start for left, right in itertools.pairwise(units)):
                 raise ValueError("the units of a message must be in order and must not overlap")
         members = sorted(u for player in self.players for u in player)
-        if members != list(range(len(self.units))) or not all(self.players):
+        if not members or members != list(range(len(self.units))) or not all(self.players):
             raise ValueError("the players must partition the units, each player holding at least one")
         if len(self.names) != len(self.players) or len(self.references) != len(self.units):
             raise ValueError("a game needs one name per player and one reference per unit")
