@@ -16,7 +16,7 @@ from typing import Literal
 
 import numpy as np
 
-from choiceaudit.shapley import Bools
+from token_noise.shapley import Bools
 
 Messages = tuple[str | None, str]  # (system message or None, user message)
 UnitKind = Literal["word", "atomic", "punctuation", "line_break"]

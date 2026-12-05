@@ -8,9 +8,9 @@ from collections.abc import Callable
 import numpy as np
 import pytest
 
-from choiceaudit.audit import EXACT_LIMIT, coalition_prompts, shapley_values
-from choiceaudit.games import Edit, EditGame, Messages, Operation, WordGame
-from choiceaudit.shapley import bootstrap_interval, probability
+from token_noise.audit import EXACT_LIMIT, coalition_prompts, shapley_values
+from token_noise.games import Edit, EditGame, Messages, Operation, WordGame
+from token_noise.shapley import bootstrap_interval, probability
 
 WEIGHTS = {"red": 0.7, "big": -0.4, "new": 0.25, "cheap": 1.1}
 

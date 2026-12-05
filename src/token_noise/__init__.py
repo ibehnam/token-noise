@@ -4,9 +4,9 @@ Companion code for "Token Noise and the Illusion of Preference: A Shapley Value 
 Choice Experiments" (arXiv:2404.01332).
 """
 
-from choiceaudit.audit import Attribution, coalition_prompts, shapley_values
-from choiceaudit.games import Edit, EditGame, Operation, Reference, Unit, WordGame, components, prompt_id
-from choiceaudit.shapley import (
+from token_noise.audit import Attribution, coalition_prompts, shapley_values
+from token_noise.games import Edit, EditGame, Operation, Reference, Unit, WordGame, components, prompt_id
+from token_noise.shapley import (
     attribute_share,
     attribute_to_other_ratio,
     bootstrap_interval,

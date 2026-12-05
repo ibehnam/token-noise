@@ -9,7 +9,7 @@ from collections.abc import Callable
 import numpy as np
 import pytest
 
-from choiceaudit.shapley import (
+from token_noise.shapley import (
     attribute_share,
     attribute_to_other_ratio,
     bootstrap_interval,

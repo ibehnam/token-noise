@@ -8,7 +8,7 @@ import random
 import numpy as np
 import pytest
 
-from choiceaudit.games import (
+from token_noise.games import (
     Edit,
     EditGame,
     Operation,

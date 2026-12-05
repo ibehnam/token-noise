@@ -1,4 +1,4 @@
-# choiceaudit
+# token-noise
 
 Companion code for the paper **Token Noise and the Illusion of Preference: A Shapley Value Framework for Auditing
 LLM-Simulated Choice Experiments** by Behnam Mohammadi ([arXiv:2404.01332](https://arxiv.org/abs/2404.01332)).
@@ -21,7 +21,7 @@ distinct prompt to your scorer once, and computes the Shapley values and their s
 ## Installation
 
 ```
-pip install git+https://github.com/ibehnam/choiceaudit
+pip install git+https://github.com/ibehnam/token-noise
 ```
 
 It needs Python 3.10 or later, NumPy, and SciPy.
@@ -34,7 +34,7 @@ attribute value with its unit, such as "$200" and "5 hours". The scorer below st
 ```python
 import math
 
-from choiceaudit import WordGame, attribute_share, bootstrap_interval, shapley_values
+from token_noise import WordGame, attribute_share, bootstrap_interval, shapley_values
 
 prompt = (
     "Which of the following flights from Chicago to Atlanta do you prefer?\n"
@@ -85,7 +85,7 @@ Each operation is one player and may hold several edits; a price change is one m
 unit as the wording edits.
 
 ```python
-from choiceaudit import Edit, EditGame, Operation
+from token_noise import Edit, EditGame, Operation
 
 
 def edit(source, target, start=0):

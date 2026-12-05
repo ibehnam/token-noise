@@ -1,5 +1,5 @@
 [project]
-name = "choiceaudit"
+name = "token-noise"
 version = "0.1.0"
 description = "Shapley-value audits of LLM-simulated choice experiments: edit games, word games, and the attribute share."
 readme = "README.md"

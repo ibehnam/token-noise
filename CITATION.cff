@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the paper."
-title: "choiceaudit: Shapley-value audits of LLM-simulated choice experiments"
+title: "token-noise: Shapley-value audits of LLM-simulated choice experiments"
 authors:
   - family-names: Mohammadi
     given-names: Behnam

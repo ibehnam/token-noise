@@ -12,8 +12,8 @@ from dataclasses import dataclass
 import numpy as np
 import numpy.typing as npt
 
-from choiceaudit.games import EditGame, Messages, WordGame, prompt_id
-from choiceaudit.shapley import INTERVAL_Z, Floats, Ints, chain_masks, exact_shapley, monte_carlo, permutations
+from token_noise.games import EditGame, Messages, WordGame, prompt_id
+from token_noise.shapley import INTERVAL_Z, Floats, Ints, chain_masks, exact_shapley, monte_carlo, permutations
 
 Game = EditGame | WordGame
 Scorer = Callable[[list[Messages]], npt.ArrayLike]  # n prompts -> n x 2 array of (log p(A), log p(B))
@@ -90,7 +90,7 @@ def shapley_values(
 ) -> Attribution:
     """Exact Shapley values when `orders` is None, every coalition scored; otherwise estimates from `orders` random
     orders of the players drawn with `seed` (Section 3.6). The score of a prompt is the log-odds
-    log p(A) - log p(B), or `payoff` of it, such as choiceaudit.shapley.probability (Appendix E.1)."""
+    log p(A) - log p(B), or `payoff` of it, such as token_noise.shapley.probability (Appendix E.1)."""
     plan = _plan(game=game, orders=orders, seed=seed)
     row_of, prompts = _distinct(game=game, masks=plan.masks)
     logprobs = np.asarray(score(prompts), dtype=np.float64)
